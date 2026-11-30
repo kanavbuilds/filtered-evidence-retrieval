@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{RRF with preserve-one masks at nominal retention $p=0.10$. All 940 query--mask instances retain judged evidence. Cost counts ranked candidates, not runtime.}
+\label{tab:policies}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Policy & Evidence $R@10$ & Filled (\%) & Mean cost \\
+\midrule
+Fixed 10 & 0.956 & 0.0 & 10.0 \\
+Fixed 50 & 0.989 & 5.7 & 50.0 \\
+Expected count & 0.995 & 71.5 & 100.4 \\
+Backfill 200 & 0.995 & 99.8 & 88.1 \\
+Doubling 200 & 0.995 & 99.8 & 125.7 \\
+Uncapped backfill & 0.995 & 100.0 & 88.2 \\
+\bottomrule
+\end{tabular}
+\end{table}

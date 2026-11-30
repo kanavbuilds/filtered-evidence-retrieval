@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "hash_algorithm": "SHA-256",
+  "files": {
+    "LICENSE": "4a8cfd22b912306f7e07574ab688658db86fa17060015b44092d7ea8fc84c623",
+    "NOTICE.md": "07824f3b36e5a30daab9b358c132ac565cecdf01c08070e7a1c099186a7a8f9f",
+    "README.md": "edd196dc406eff63d6d7fb6e509e160904b615511cedee8c9b19455924e4e17e",
+    "audit.json": "2f7429dabf80a9515e287d2952a9e663822daebc93152eae4f61bdea58164fa5",
+    "audit_results.py": "20a59cb9cd268a8c85864f6a1a8681cb5c7563e9039d592b009958c1370469ce",
+    "build_rankings.py": "394d675fd4f0dd3098f94d033a4bdd1412e785d14aff0c7fe3b0d8af5db71d6f",
+    "data_manifest.json": "090e299b03c7337ab92871cc2e6d8e1ef639ed4f462fe6d6f15a5fa1045471d6",
+    "download_inputs.py": "ec1b333f40e9762616a5011eccc53db82c65b09cf6eaccbf4280e88db6a79420",
+    "evaluate.py": "7291f24c6a0b86f470e7976f1eb1de0e57daefbba8795f029da0268c28d9e6bf",
+    "model_manifest.json": "4819d6c832db2952ca3a1ff3fc0e7b0408ffdd1d613a5984f66be2cab6a5b342",
+    "opportunity_table.tex": "8d04aa4c3491f412b44336cc07fbb09a69bd9b82fbf9ea85013bbbda9496d237",
+    "per_query.jsonl.gz": "b0df38dfde508a769c4f1ee5d50c56b54ca34c9e27e5744da293eeb0ce91e7b5",
+    "policy_table.tex": "f0b35aa5a8adda12e2d2ca24ea29985306e0b3a0b49268fd1b145d79be0b3c89",
+    "ranker_table.tex": "33d9a6e027e47ec0d18e5f4cd68eeab6c469c9cadfd26cb54422ec68b724cfde",
+    "ranking_manifest.json": "4dd2982020dc01dd83cd4f2f89c586f359e7c93d9a6ff0106fcf5923f20a1150",
+    "rankings.npz": "03926eb615f848ff614231df8f3c99e321e0c04cc5b55af1830d3e53893b6626",
+    "render_tables.py": "59d04fae2cd6d741528e89a0a20c8f5162da4a26a61da6729e439103ea859342",
+    "requirements.txt": "5a792e311de71ae1803b124150a88df21c0dae91ee014131b8602e31b29407f3",
+    "results.json": "0b51b32f4f888980a53299a00dbdda4f84399c2fc94c071e4c4662abca83803b"
+  }
+}

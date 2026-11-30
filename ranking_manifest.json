@@ -1,0 +1,32 @@
+{
+  "corpus_size": 5183,
+  "queries": 188,
+  "original_dev_queries": 300,
+  "evidence_pairs": 209,
+  "labels_used_for_ranking": false,
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75,
+    "tokenization": "Unicode word regex, lowercase, no stemming or stopwords, unique query terms"
+  },
+  "dense": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "pooling": "attention-masked mean then L2 norm",
+    "max_tokens": 256,
+    "batch_size": 32
+  },
+  "rrf_constant": 60,
+  "tie_break": "ascending numeric document ID",
+  "timing_diagnostic_seconds": {
+    "bm25_construction_and_scoring": 0.7096559579949826,
+    "dense_encoding_and_scoring": 42.50941574999888
+  },
+  "input_hashes": {
+    "corpus.jsonl": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+    "claims_dev.jsonl": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217"
+  },
+  "dependencies": {
+    "numpy": "2.4.6",
+    "torch": "2.8.0"
+  }
+}

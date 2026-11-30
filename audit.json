@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "policy_rows": 135360,
+  "query_mask_settings": 7520,
+  "checks": 1055100,
+  "independent_replay": true,
+  "scope": "Input permutations; masks; candidate depth; output order/eligibility; gold intersection; aggregate recall/fill/cost. Same AI assistant authored both implementations; this is not independent human validation."
+}

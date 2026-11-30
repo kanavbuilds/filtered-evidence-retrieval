@@ -1,0 +1,15 @@
+\begin{table}[t]
+\caption{Ranker sensitivity. Unfiltered scores use 188 claims; filtered scores use preserve-one masks at $p=0.10$ (940 repeated instances). $R$ is judged evidence recall at ten.}
+\label{tab:rankers}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{Unfiltered} & \multicolumn{2}{c}{Filtered $R$} \\
+Ranker & $R$ & nDCG & Fixed 10 & Backfill \\
+\midrule
+BM25 & 0.930 & 0.816 & 0.934 & 0.960 \\
+MiniLM & 0.912 & 0.774 & 0.910 & 0.988 \\
+RRF & 0.949 & 0.825 & 0.956 & 0.995 \\
+\bottomrule
+\end{tabular}
+\end{table}
